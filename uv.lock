@@ -515,7 +515,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "genesis-world", specifier = ">=1.2.3" },
-    { name = "ribs", specifier = ">=0.12.0" },
+    { name = "ribs", specifier = ">=0.12.2" },
     { name = "torch", specifier = ">=2.13.0" },
 ]
 
@@ -1607,7 +1607,7 @@ wheels = [
 
 [[package]]
 name = "ribs"
-version = "0.12.0"
+version = "0.12.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "array-api-compat" },
@@ -1621,9 +1621,9 @@ dependencies = [
     { name = "threadpoolctl" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/81/b7/d7a2ccbd4935e4384819c936613e2c3016199379d6eacac353a08d264162/ribs-0.12.0.tar.gz", hash = "sha256:1c25935017d1af0f9b83192f0f3b0c303802ce817d0e9848cc1899657f95cb01", size = 215381, upload-time = "2026-07-22T09:22:00.547Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/33/ec/e67d21284d7e86eae5e6877410195e48e5bffc6e299e527d0779666dd230/ribs-0.12.2.tar.gz", hash = "sha256:b3fc79a4620bede5db6ef3e76fa6ede91679b06b0c52ace2f1a1f7f84c293aec", size = 215964, upload-time = "2026-11-23T06:42:24.174Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ac/0b/afc2321047d51801866370d12fea70c9961488b3f4fc232b93a6d8e12def/ribs-0.12.0-py3-none-any.whl", hash = "sha256:ed2b7d0aef35b23410ebf9ca57e03173e3e1384ce7344a0b77e978f4f15321e6", size = 230704, upload-time = "2026-07-22T09:21:59.154Z" },
+    { url = "https://files.pythonhosted.org/packages/18/77/71cefd12e98eb558932e144c428d5e803726946837976d164aca324b6025/ribs-0.12.2-py3-none-any.whl", hash = "sha256:f6e58a6c3913fe1a0836f15f6393dc52c6fe59e5e1bce864267e323c72080da3", size = 231020, upload-time = "2026-11-23T06:42:23.05Z" },
 ]
 
 [[package]]
